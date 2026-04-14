@@ -1,0 +1,44 @@
+.layout {
+    display: grid;
+    height: 100vh;
+
+    grid-template-areas: 
+        "header header "
+        "sidebar content"
+        "footer footer ";
+
+    grid-template-columns: 260px 1fr;
+    grid-template-rows: 64px 1fr 40px;
+}
+
+.header {
+    grid-area: header;
+    background: linear-gradient(135deg, #312e81, #4338ca);
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8f0;
+}
+
+.content {
+    grid-area: content;
+    overflow: auto;
+    background-color: #f1f5f9;
+}
+
+.footer {
+    grid-area: footer;
+    background: linear-gradient(135deg, #312e81, #4338ca);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+}

@@ -1,0 +1,30 @@
+:host {
+  display: block;
+  padding: 1rem 0.75rem;
+}
+
+:host ::ng-deep .mat-mdc-list-item {
+  border-radius: 10px !important;
+  margin-bottom: 2px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  transition: background 0.15s;
+}
+
+:host ::ng-deep .mat-mdc-list-item:hover {
+  background: #f1f5f9 !important;
+}
+
+:host ::ng-deep .mdc-list-item--activated {
+  background: #eef2ff !important;
+  color: #4f46e5 !important;
+}
+
+:host ::ng-deep .mdc-list-item--activated .mat-icon {
+  color: #4f46e5 !important;
+}
+
+.menu a {
+  padding-left: 12px;
+}

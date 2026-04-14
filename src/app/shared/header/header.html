@@ -1,0 +1,18 @@
+<mat-toolbar>
+  <span>Sistema</span>
+  <span class="spacer"></span>
+  
+  <div class="avatar" [matMenuTriggerFor]="menu" >{{ auth.currentUser()?.name | uppercase  | slice:0:2 }}</div>
+
+<mat-menu #menu="matMenu">
+  <button mat-menu-item disabled>
+    <mat-icon>person</mat-icon>
+    <span>{{ auth.currentUser()?.name}}</span>
+  </button>
+  <button mat-menu-item (click)="logout()">
+    <mat-icon>logout</mat-icon>
+    <span>Cerrar Sesion</span>
+  </button>
+</mat-menu>
+  
+</mat-toolbar>
